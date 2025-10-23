@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bel Roy | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {margin: 0; 
+        padding: 0; 
+        box-sizing: border-box;}
+    body {
+        font-family: sans-serif; 
+        background-color:white; 
+        color:rgb(20, 20, 125); 
+        line-height: 1.6;}
+
+    header {
+        position: sticky; 
+        top: 0; 
+        background:rgba(15, 15, 98, 0.651); 
+        color: white; 
+        padding: 24px 32px; 
+        display: flex; 
+        justify-content:space-between; 
+        align-items: center; 
+        z-index: 1000;}
+    header h1 {
+        font-size: 24px; 
+    }
+    nav ul {
+        display: flex;
+         gap: 24px; 
+         list-style: none;
+    }
+    nav a {
+        color: white; 
+        text-decoration: none; 
+        font-weight: 500; 
+        }
+    
+    .hero {
+        display: flex; 
+        flex-direction: column; 
+        justify-content: center; 
+        align-items: center; 
+        text-align: center; 
+        min-height: 500px;
+        background-color: rgb(36, 36, 124) ;
+        color: white; 
+        
+    }
+   
+    
+    
+    .btn {
+        background: #3b82f6; 
+        color: white; 
+        padding: 10px 15px ;
+        border-radius: 8px; 
+        text-decoration: none; 
+        font-weight: 600;
+    }
+    
+    section {
+        padding: 64px 32px;
+        
+          margin: auto;
+    }
+    h2.section-title {
+        text-align: center; 
+        font-size: 32px; margin-bottom: 32px; 
+        color:rgba(8, 8, 88, 0.331);
+    }
+    .about, .contact {
+        text-align: center;
+    }
+    .about p {
+        max-width: 700px; 
+        margin: auto; 
+        color:black;
+    }
+    .portfolio-grid {
+        display: grid;  
+        gap: 32px;
+    }
+    .card {
+        background: white; border-radius: 12px; 
+         }
+    
+    
+    
+    
+    footer {
+        background: #111827; 
+        color: white; 
+        text-align: center; 
+        padding: 32px; 
+        font-size: 18px;}
+  
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bel Roy</h1>
+    
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Hi, I'm Bel Roy</h2>
+    <p>A passionate Backend & DevOps Engineer dedicated to building efficient systems and high-performance solutions.</p>
+    <a href="#portfolio" class="btn">View My Work</a>
+  </section>
+
+  <section class="about" id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>I specialize in backend development and DevOps automation. My mission is to make complex systems simple, reliable, and scalable. I'm always exploring new technologies to push limits and achieve the best possible results.</p>
+  </section>
+
+  <section class="portfolio" >
+    <h2 class="section-title">Portfolio</h2>
+    <div class="portfolio-grid">
+      <div class="card">
+        
+        <div>
+          <h3>Automation Script</h3>
+          <p>A Python-based CLI automation tool that simplifies daily DevOps tasks.</p>
+        </div>
+      </div>
+      
+      </div>
+      
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" >
+    <h2 class="section-title">Contact</h2>
+    <p>If you'd like to collaborate or discuss opportunities, feel free to reach out!</p>
+    <a href="mutuaroymulinge@gmail.com" class="btn">Email Me</a>
+  </section>
+
+  <footer>
+    <p> <span id="year"></span> Bel Roy. All rights reserved.</p>
+  </footer>
+
+  
+</body>
+</html>
